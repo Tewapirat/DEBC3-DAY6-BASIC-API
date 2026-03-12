@@ -1,0 +1,550 @@
+{
+  "info": {
+    "_postman_id": "fef037b0-08ae-47fd-aacf-dcf0e19046e9",
+    "name": "BEBC3",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "26811328",
+    "_collection_link": "https://go.postman.co/collection/26811328-fef037b0-08ae-47fd-aacf-dcf0e19046e9?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "product",
+      "item": [
+        {
+          "name": "get product",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "get product successfully",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{devUrl}}/products",
+                  "host": [
+                    "{{devUrl}}"
+                  ],
+                  "path": [
+                    "products"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "625"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"271-5tGPd7mQsZ7ylqsQO6mFQzOTP7Q\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 12 Mar 2026 04:40:35 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "[\n    {\n        \"id\": 1,\n        \"name\": \"Product 1\",\n        \"price\": \"29.99\",\n        \"discount\": \"0.00\",\n        \"review_count\": 10,\n        \"image_url\": \"https://example.com/image1.jpg\"\n    },\n    {\n        \"id\": 2,\n        \"name\": \"Product 2\",\n        \"price\": \"19.99\",\n        \"discount\": \"5.00\",\n        \"review_count\": 20,\n        \"image_url\": \"https://example.com/image2.jpg\"\n    },\n    {\n        \"id\": 3,\n        \"name\": \"Product 3\",\n        \"price\": \"39.99\",\n        \"discount\": \"10.00\",\n        \"review_count\": 15,\n        \"image_url\": \"https://example.com/image3.jpg\"\n    },\n    {\n        \"id\": 4,\n        \"name\": \"Product 4\",\n        \"price\": \"49.99\",\n        \"discount\": \"0.00\",\n        \"review_count\": 7,\n        \"image_url\": \"https://example.com/image4.jpg\"\n    },\n    {\n        \"id\": 5,\n        \"name\": \"Product 5\",\n        \"price\": \"59.99\",\n        \"discount\": \"0.00\",\n        \"review_count\": 7,\n        \"image_url\": \"https://example.com/image5.jpg\"\n    }\n]"
+            }
+          ]
+        },
+        {
+          "name": "get product by id",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": " {\n        \"id\": 5,\n        \"name\": \"Product 5\",\n        \"price\": \"59.99\",\n        \"discount\": \"0.00\",\n        \"review_count\": 7,\n        \"image_url\": \"https://example.com/image5.jpg\"\n}"
+            },
+            "url": {
+              "raw": "{{devUrl}}/products/1",
+              "host": [
+                "{{devUrl}}"
+              ],
+              "path": [
+                "products",
+                "1"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "get product by id",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": " {\n        \"id\": 5,\n        \"name\": \"Product 5\",\n        \"price\": \"59.99\",\n        \"discount\": \"0.00\",\n        \"review_count\": 7,\n        \"image_url\": \"https://example.com/image5.jpg\"\n}"
+                },
+                "url": {
+                  "raw": "{{devUrl}}/products/1",
+                  "host": [
+                    "{{devUrl}}"
+                  ],
+                  "path": [
+                    "products",
+                    "1"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "185"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"b9-jpbFICutyhTt5nOxpoqTmcfpmJw\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 12 Mar 2026 04:27:24 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Product id 1 retrieved successfully. \",\n    \"data\": [\n        {\n            \"id\": 1,\n            \"name\": \"Product 1\",\n            \"price\": \"29.99\",\n            \"discount\": \"0.00\",\n            \"review_count\": 10,\n            \"image_url\": \"https://example.com/image1.jpg\"\n        }\n    ]\n}"
+            }
+          ]
+        },
+        {
+          "name": "create product",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": " {\n        \"id\": 5,\n        \"name\": \"Product 5\",\n        \"price\": \"59.99\",\n        \"discount\": \"0.00\",\n        \"review_count\": 7,\n        \"image_url\": \"https://example.com/image5.jpg\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{devUrl}}/products",
+              "host": [
+                "{{devUrl}}"
+              ],
+              "path": [
+                "products"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "create product successfully",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": " {\n        \"id\": 5,\n        \"name\": \"Product 5\",\n        \"price\": \"59.99\",\n        \"discount\": \"0.00\",\n        \"review_count\": 7,\n        \"image_url\": \"https://example.com/image5.jpg\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{devUrl}}/products",
+                  "host": [
+                    "{{devUrl}}"
+                  ],
+                  "path": [
+                    "products"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "123"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"7b-MTUODCRxWTflCq6tF7Pj/Bu60M0\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 12 Mar 2026 04:00:14 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 5,\n    \"name\": \"Product 5\",\n    \"price\": \"59.99\",\n    \"discount\": \"0.00\",\n    \"review_count\": 7,\n    \"image_url\": \"https://example.com/image5.jpg\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "update product",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{devUrl}}/products/1",
+              "host": [
+                "{{devUrl}}"
+              ],
+              "path": [
+                "products",
+                "1"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "table product not found",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": " {\n        \"id\": 5,\n        \"name\": \"Product 5_updated\",\n        \"price\": \"59.99\",\n        \"discount\": \"0.00\",\n        \"review_count\": 7,\n        \"image_url\": \"https://example.com/image5.jpg\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{devUrl}}/products/5",
+                  "host": [
+                    "{{devUrl}}"
+                  ],
+                  "path": [
+                    "products",
+                    "5"
+                  ]
+                }
+              },
+              "status": "Internal Server Error",
+              "code": 500,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "346"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"15a-SYvgC0J+GN6OpDsUc/JQAc5PPN4\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 12 Mar 2026 04:41:02 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Error occurred while retriveving products\",\n    \"error\": {\n        \"code\": \"ER_NO_SUCH_TABLE\",\n        \"errno\": 1146,\n        \"sqlState\": \"42S02\",\n        \"sqlMessage\": \"Table 'mydatabase.product' doesn't exist\",\n        \"sql\": \"UPDATE product SET name = 'Product 5_updated', price = '59.99', discount = '0.00', review_count = 7, image_url = 'https://example.com/image5.jpg' WHERE id = 5\"\n    }\n}"
+            },
+            {
+              "name": "update product successfully",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": " {\n        \"id\": 5,\n        \"name\": \"Product 5_updated\",\n        \"price\": \"59.99\",\n        \"discount\": \"0.00\",\n        \"review_count\": 7,\n        \"image_url\": \"https://example.com/image5.jpg\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{devUrl}}/products/5",
+                  "host": [
+                    "{{devUrl}}"
+                  ],
+                  "path": [
+                    "products",
+                    "5"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "182"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"b6-J5idbEEGGzwqtfwReYVwRFRvpgo\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 12 Mar 2026 04:42:38 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Priduct updated successfully.\",\n    \"data\": {\n        \"id\": 5,\n        \"name\": \"Product 5_updated\",\n        \"price\": \"59.99\",\n        \"discount\": \"0.00\",\n        \"review_count\": 7,\n        \"image_url\": \"https://example.com/image5.jpg\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "delete product",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "{{devUrl}}/products/1",
+              "host": [
+                "{{devUrl}}"
+              ],
+              "path": [
+                "products",
+                "1"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "delete successfully",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": ""
+                },
+                "url": {
+                  "raw": "{{devUrl}}/products/5",
+                  "host": [
+                    "{{devUrl}}"
+                  ],
+                  "path": [
+                    "products",
+                    "5"
+                  ]
+                }
+              },
+              "status": "No Content",
+              "code": 204,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"34-sVbjBmWG1IbiwXdzK+6vzFZht6o\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 12 Mar 2026 04:44:40 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": null
+            }
+          ]
+        },
+        {
+          "name": "search",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "{{devUrl}}/products/search/Product 4",
+              "host": [
+                "{{devUrl}}"
+              ],
+              "path": [
+                "products",
+                "search",
+                "Product 4"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "search",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": ""
+                },
+                "url": {
+                  "raw": "{{devUrl}}/products/search/Product 4",
+                  "host": [
+                    "{{devUrl}}"
+                  ],
+                  "path": [
+                    "products",
+                    "search",
+                    "Product 4"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "134"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"86-RZLWKHwLt84HIRUxnvfawtjEIxw\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 12 Mar 2026 04:38:21 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"data\": [\n        {\n            \"id\": 4,\n            \"name\": \"Product 4\",\n            \"price\": \"49.99\",\n            \"discount\": \"0.00\",\n            \"review_count\": 7,\n            \"image_url\": \"https://example.com/image4.jpg\"\n        }\n    ]\n}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
